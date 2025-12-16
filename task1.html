@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK1</title>
+</head>
+<body>
+    <input id="inputbox" onkeyup="update()" >
+    <!--<button onclick="update()">btn</button>-->
+    <h1 id="result"></h1>
+
+    <script>
+        var input=document.getElementById("inputbox")
+        var result1=document.getElementById("result")
+
+        function update()
+        {
+            result1.textContent=input.value
+        }
+    </script>
+</body>
+</html>

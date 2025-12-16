@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="input">
+    <button onclick="show ()">Show Text</button>
+    <p id="xyz"></p>
+    <button onclick="clearText()">Clear text</button>
+
+    <script>
+        var input= document.getElementById ("input")
+        var xyz= document.getElementById ("xyz")
+
+        function show()
+        {
+         xyz.textContent = input.value.toUpperCase();
+
+        }
+
+        function clearText()
+        {
+          xyz.textContent = "";
+        }
+    </script>
+</body>
+</html>

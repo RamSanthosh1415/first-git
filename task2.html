@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK2</title>
+</head>
+<body>
+
+    <button onclick="ADD()">ADD</button>
+    <div id="abc"></div>
+    <script>
+         var div=document.getElementById("abc")
+
+         function ADD()
+         {
+            //creat enew element
+            var list=document.createElement("h3")
+            list.textContent="Hello" 
+            div.append(list)
+         }
+    </script>
+</body>
+</html>

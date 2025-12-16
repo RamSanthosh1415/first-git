@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task4</title>
+</head>
+<body>
+    <h1 id="result">Name</h1>
+    <button onclick="john(event)">John</button>
+    <button onclick="john(event)">Praveen</button>
+    <button onclick="john(event)">Karthi</button>
+
+    <script>
+       var h1=document.getElementById("result") 
+
+        function john(event)
+        {
+          h1.textContent=event.target.textContent
+        }
+
+      /* function praveen()
+        { h1.textContent="Praveen"}
+       
+         function karthi()
+       {h1.textContent="Karthi"}
+       */
+
+    </script>
+</body>
+</html>

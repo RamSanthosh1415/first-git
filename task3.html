@@ -1,0 +1,24 @@
+<button id="btn" onclick="change()">Change color</button>
+<script>
+    var btn = document.getElementById("btn")
+    
+    function change()
+    {
+        btn.style.backgroundColor="red"
+    }
+</script>
+<br><br>
+<div id="cc" style="background-color: aliceblue; padding: 20px">Change color</div>
+<br>
+<button onclick="changecolor('red')">Red</button>
+<button onclick="changecolor('Green')">Green</button>
+<button onclick="changecolor('blue')">Blue</button>
+
+<script>
+    var p= document.getElementById("cc")
+
+    function changecolor(color)
+    {
+      p.style.backgroundColor= color;
+    }
+</script>
